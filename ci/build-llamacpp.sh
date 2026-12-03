@@ -18,7 +18,7 @@
 #   LLAMACPP_EXTRA_CMAKE_ARGS  extra (space-separated) llama.cpp CMake args
 set -euo pipefail
 
-LLAMACPP_REF=${LLAMACPP_REF:-v1.0.0}
+LLAMACPP_REF=${LLAMACPP_REF:-main}
 VULKAN_REF=${VULKAN_REF:-v1.4.368}
 SPIRV_HEADERS_REF=${SPIRV_HEADERS_REF:-vulkan-sdk-1.4.363.0}
 
@@ -149,7 +149,7 @@ build_vulkan_deps() {
 
 build_llamacpp() {
   log "Cross-building llama.cpp $LLAMACPP_REF (GGML_VULKAN=ON)"
-  fetch https://github.com/ggml-org/llama.cpp.git "$LLAMACPP_REF" "$SRC_DIR/llama.cpp"
+  fetch https://github.com/PrismML-Eng/llama.cpp "$LLAMACPP_REF" "$SRC_DIR/llama.cpp"
 
   local glslc extra_args
   read -ra extra_args <<<"${LLAMACPP_EXTRA_CMAKE_ARGS:-}"
