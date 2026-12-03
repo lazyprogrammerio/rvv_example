@@ -6,6 +6,11 @@ name: cross-build-llamacpp
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
 
 permissions:
   contents: read
