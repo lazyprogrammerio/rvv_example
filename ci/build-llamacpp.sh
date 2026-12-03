@@ -18,7 +18,7 @@
 #   LLAMACPP_EXTRA_CMAKE_ARGS  extra (space-separated) llama.cpp CMake args
 set -euo pipefail
 
-LLAMACPP_REF=${LLAMACPP_REF:-main}
+LLAMACPP_REF=${LLAMACPP_REF:-prism}
 VULKAN_REF=${VULKAN_REF:-v1.4.368}
 SPIRV_HEADERS_REF=${SPIRV_HEADERS_REF:-vulkan-sdk-1.4.363.0}
 
